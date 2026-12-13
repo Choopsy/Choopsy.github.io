@@ -234,6 +234,30 @@ details[open] .pm::after{transform:rotate(0)}
 .next__go{position:absolute;right:24px;bottom:24px}
 .next__art{border:0}
 
+/* ---------- Galeries de projet ---------- */
+.gal{display:flex;flex-direction:column;gap:clamp(40px,5vw,64px)}
+.gal__head{display:flex;align-items:baseline;justify-content:space-between;gap:16px;margin-bottom:16px;padding-bottom:10px;border-bottom:var(--bw) solid var(--line)}
+.gal__head h3{font-size:clamp(18px,1.8vw,22px)}
+.planche__art{display:block;cursor:zoom-in}
+.planche--plan .planche__art{background:#fff}
+.planche--plan .planche__art img{object-fit:contain;padding:10px}
+.planche--plan:hover .planche__art img{transform:none}
+.planche:hover .planche__art img{transform:scale(1.03)}
+.figs{grid-template-columns:repeat(auto-fit,minmax(170px,1fr))!important}
+.intro{display:flex;flex-direction:column;gap:14px;font-size:17px;max-width:68ch}
+.ext{align-self:flex-start}
+.phead .back{display:table;margin-bottom:28px}
+.portrait{margin:0;border:var(--bw) solid var(--line);border-radius:var(--radius-lg);overflow:hidden}
+.portrait img{width:100%;aspect-ratio:4/5;object-fit:cover;object-position:50% 25%}
+.lb{border:0;padding:0;background:transparent;max-width:min(96vw,1600px);max-height:94vh;margin:auto;overflow:visible}
+.lb::backdrop{background:rgba(8,10,14,.88)}
+.lb img{max-width:min(96vw,1600px);max-height:86vh;width:auto;height:auto;margin:0 auto;background:#fff;object-fit:contain}
+.lb p{color:#F4F3EF;font:13px/1.4 var(--f-mono);text-align:center;padding:10px 40px 0}
+.lb button{position:fixed;top:12px;right:12px;width:44px;height:44px;border:0;border-radius:50%;background:#F4F3EF;color:#111;font-size:24px;line-height:1;cursor:pointer}
+.lb__nav{position:fixed;top:50%;transform:translateY(-50%)}
+.lb button.lb__prev{left:12px;right:auto;top:50%}
+.lb button.lb__next{top:50%}
+
 /* ---------- Parcours ---------- */
 .phead{padding:clamp(48px,7vw,88px) 0 40px}
 .phead h1{font-size:var(--h1);margin:12px 0}
@@ -313,11 +337,16 @@ details[open] .pm::after{transform:rotate(0)}
   .xp{grid-template-columns:1fr;gap:6px}
   .xp__date{flex-direction:row;align-items:center;gap:10px}
   .acc-list p{padding-left:0}
+  .gal__head{flex-direction:column;gap:2px}
+  .intro{font-size:16px}
+  .lb button.lb__prev,.lb button.lb__next{top:auto;bottom:12px}
 }
 @media (max-width:400px){
   .stats__grid{grid-template-columns:1fr 1fr}
   .num{font-size:30px}
   .planches__grid{grid-template-columns:1fr}
+  .gal .planches__grid{grid-template-columns:1fr 1fr;gap:8px}
+  .gal .planche figcaption .mono{display:none}
 }
 
 /* ===== Thème : Béton ===== */

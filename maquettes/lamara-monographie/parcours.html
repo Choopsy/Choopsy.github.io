@@ -38,6 +38,7 @@
       <div class="block"><span class="kicker">01–02</span><h2>Formation</h2><div class="forms"><article class="form"><span class="mono">Depuis 2025</span><h3>Master GéoArchitecture, urbanisme et aménagement du territoire</h3><p>Université de Bretagne Occidentale, Brest</p></article><article class="form"><span class="mono">2017 – 2022</span><h3>Master Architecture, urbanisme et métiers de la ville</h3><p>Université Mouloud Mammeri, Tizi-Ouzou</p></article></div></div>
     </div>
     <aside class="cv__side">
+      <figure class="portrait"><img src="../lamara/images/commun/01-portrait-m.jpg" alt="Portrait d'Ali Ahmed Lamara" width="1481" height="1600" loading="lazy" decoding="async"></figure>
       <div class="panel"><h2>Compétences</h2><ul class="tags"><li>Diagnostic territorial</li><li>Analyse spatiale et SIG</li><li>Planification (PLH, PLUi)</li><li>Concertation</li><li>Conception architecturale</li><li>Suivi de chantier</li></ul></div>
       <div class="panel"><h2>Outils</h2><dl class="tools"><dt>SIG</dt><dd>QGIS, ArcGIS, uMap</dd><dt>CAO et BIM</dt><dd>AutoCAD, Revit, SketchUp</dd><dt>Rendu 3D</dt><dd>Lumion, Enscape</dd><dt>Graphisme</dt><dd>Illustrator, Inkscape</dd></dl></div>
       <div class="panel"><h2>Langues</h2><ul class="langs"><li><strong>Français</strong><span>C2</span></li><li><strong>Anglais</strong><span>C2</span></li><li><strong>Arabe</strong><span>avancé</span></li><li><strong>Kabyle</strong><span>maternelle</span></li></ul></div>
@@ -74,6 +75,14 @@ document.querySelectorAll('.filters button').forEach(function(b){b.addEventListe
   var f=b.dataset.f;document.querySelectorAll('.filters button').forEach(function(x){x.setAttribute('aria-pressed',x===b)});
   document.querySelectorAll('.card').forEach(function(c){c.hidden=!(f==='tous'||c.dataset.cats.indexOf(f)>-1)});
 })});
+(function(){var L=[].slice.call(document.querySelectorAll('.planche__art'));if(!L.length)return;
+  var d=document.createElement('dialog');d.className='lb';d.innerHTML='<button type="button" class="lb__x" aria-label="Fermer">×</button><button type="button" class="lb__prev" aria-label="Image précédente">‹</button><button type="button" class="lb__next" aria-label="Image suivante">›</button><img alt=""><p></p>';document.body.appendChild(d);
+  var i=0,im=d.querySelector('img'),cp=d.querySelector('p');function show(n){i=(n+L.length)%L.length;im.src=L[i].href;im.alt=L[i].dataset.cap;cp.textContent=L[i].dataset.cap}
+  L.forEach(function(a,n){a.addEventListener('click',function(e){e.preventDefault();show(n);d.showModal()})});
+  d.querySelector('.lb__x').onclick=function(){d.close()};d.querySelector('.lb__prev').onclick=function(){show(i-1)};d.querySelector('.lb__next').onclick=function(){show(i+1)};
+  d.addEventListener('click',function(e){if(e.target===d)d.close()});
+  d.addEventListener('keydown',function(e){if(e.key==='ArrowLeft')show(i-1);if(e.key==='ArrowRight')show(i+1)});
+})();
 document.querySelectorAll('.menu__panel a').forEach(function(a){a.addEventListener('click',function(){a.closest('details').open=false})});
 </script>
 </body>
