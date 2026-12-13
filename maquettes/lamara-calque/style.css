@@ -246,6 +246,12 @@ details[open] .pm::after{transform:rotate(0)}
 .figs{grid-template-columns:repeat(auto-fit,minmax(170px,1fr))!important}
 .intro{display:flex;flex-direction:column;gap:14px;font-size:17px;max-width:68ch}
 .ext{align-self:flex-start}
+.gal__group{scroll-margin-top:84px}
+.gal__head h3{display:flex;align-items:center;gap:12px;flex-wrap:wrap}
+.gal__head h3 .logo{height:40px;padding:4px 6px}
+.ig{display:inline-flex;align-items:center;justify-content:center;width:40px;height:40px;border:1px solid var(--line);background:var(--surface);color:var(--key);transition:background .2s,color .2s}
+.ig .ico{width:20px;height:20px}
+.ig:hover{background:var(--key);color:#fff}
 .logo{display:inline-flex;align-items:center;justify-content:center;height:56px;min-width:56px;max-width:140px;padding:6px 10px;background:#fff;border:1px solid var(--line);flex:none}
 .logo img{height:100%;width:auto;max-width:100%;object-fit:contain}
 .logos{display:flex;flex-wrap:wrap;gap:8px;padding:14px 16px;border-top:var(--bw) solid var(--line)}
