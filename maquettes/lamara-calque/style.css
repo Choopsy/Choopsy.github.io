@@ -246,6 +246,14 @@ details[open] .pm::after{transform:rotate(0)}
 .figs{grid-template-columns:repeat(auto-fit,minmax(170px,1fr))!important}
 .intro{display:flex;flex-direction:column;gap:14px;font-size:17px;max-width:68ch}
 .ext{align-self:flex-start}
+.logo{display:inline-flex;align-items:center;justify-content:center;height:56px;min-width:56px;max-width:140px;padding:6px 10px;background:#fff;border:1px solid var(--line);flex:none}
+.logo img{height:100%;width:auto;max-width:100%;object-fit:contain}
+.logos{display:flex;flex-wrap:wrap;gap:8px;padding:14px 16px;border-top:var(--bw) solid var(--line)}
+.phead__row{display:flex;flex-wrap:wrap;align-items:center;gap:12px;margin-top:20px}
+.phead__row .logos{padding:0;border:0}.phead__row .ext-links{margin:0}
+.xp__body{display:flex;justify-content:space-between;align-items:flex-start;gap:16px}
+.xp__body .logo{height:52px;max-width:140px;padding:5px 8px}
+.form .logo{height:52px;margin-bottom:12px;align-self:flex-start}
 .ext-links{display:flex;flex-wrap:wrap;gap:10px;margin-top:6px}
 .phead .ext-links{margin-top:20px}
 .xp__org a,.xp a{color:var(--key)}
