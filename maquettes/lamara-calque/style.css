@@ -428,6 +428,16 @@ section{border-bottom:1px dashed var(--line)}
 .card__type{font-family:var(--f-mono);font-size:12px}
 .card__media .card__pl{top:-22px;right:0}
 .card__media{overflow:visible}
+/* accueil resserré */
+.t-calque{--sec:clamp(40px,5vw,64px)}
+.t-calque .hero{padding:clamp(28px,4vw,48px) 0}
+.card__media{aspect-ratio:16/10}
+.card__media img{position:absolute;inset:0;width:100%;height:100%}
+.card__media .card__pl{z-index:1}
+.cards{grid-template-columns:repeat(4,1fr);gap:16px}
+.card h3{font-size:17px}
+@media (max-width:1100px){.cards{grid-template-columns:repeat(2,1fr)}}
+@media (max-width:720px){.cards{grid-template-columns:1fr}}
 .ongoing{border:1.5px dashed var(--ink);background:var(--surface)}
 .ongoing .badge{color:var(--key);border-color:var(--key)}
 .contact .kicker{font-size:0}.contact .kicker__n{font-size:11px}
