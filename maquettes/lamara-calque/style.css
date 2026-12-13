@@ -246,6 +246,9 @@ details[open] .pm::after{transform:rotate(0)}
 .figs{grid-template-columns:repeat(auto-fit,minmax(170px,1fr))!important}
 .intro{display:flex;flex-direction:column;gap:14px;font-size:17px;max-width:68ch}
 .ext{align-self:flex-start}
+.ext-links{display:flex;flex-wrap:wrap;gap:10px;margin-top:6px}
+.phead .ext-links{margin-top:20px}
+.xp__org a,.xp a{color:var(--key)}
 .hero__fig--portrait{justify-self:end;width:min(100%,400px);text-decoration:none;color:inherit}
 .hero__fig--portrait .hero__art{display:block;aspect-ratio:4/5}
 .hero__fig--portrait .hero__art img{object-position:50% 20%}
