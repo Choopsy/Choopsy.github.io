@@ -248,7 +248,7 @@ details[open] .pm::after{transform:rotate(0)}
 .ext{align-self:flex-start}
 .phead .back{display:table;margin-bottom:28px}
 .portrait{margin:0;border:var(--bw) solid var(--line);border-radius:var(--radius-lg);overflow:hidden}
-.portrait img{width:100%;aspect-ratio:4/5;object-fit:cover;object-position:50% 25%}
+.portrait img{width:100%;height:auto;aspect-ratio:4/5;object-fit:cover;object-position:50% 25%}
 .lb{border:0;padding:0;background:transparent;max-width:min(96vw,1600px);max-height:94vh;margin:auto;overflow:visible}
 .lb::backdrop{background:rgba(8,10,14,.88)}
 .lb img{max-width:min(96vw,1600px);max-height:86vh;width:auto;height:auto;margin:0 auto;background:#fff;object-fit:contain}
