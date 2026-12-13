@@ -246,6 +246,12 @@ details[open] .pm::after{transform:rotate(0)}
 .figs{grid-template-columns:repeat(auto-fit,minmax(170px,1fr))!important}
 .intro{display:flex;flex-direction:column;gap:14px;font-size:17px;max-width:68ch}
 .ext{align-self:flex-start}
+.hero__fig--portrait{justify-self:end;width:min(100%,400px);text-decoration:none;color:inherit}
+.hero__fig--portrait .hero__art{display:block;aspect-ratio:4/5}
+.hero__fig--portrait .hero__art img{object-position:50% 20%}
+.hero__fig--portrait:hover .hero__art img{transform:scale(1.03)}
+.hero__go{display:flex!important;justify-content:space-between;align-items:center;gap:12px;padding:10px 6px 4px;font-size:12px;letter-spacing:.08em;text-transform:uppercase;color:var(--key)}
+.hero__fig--portrait:hover .hero__go span{text-decoration:underline}
 .phead .back{display:table;margin-bottom:28px}
 .portrait{margin:0;border:var(--bw) solid var(--line);border-radius:var(--radius-lg);overflow:hidden}
 .portrait img{width:100%;height:auto;aspect-ratio:4/5;object-fit:cover;object-position:50% 25%}
@@ -291,6 +297,7 @@ details[open] .pm::after{transform:rotate(0)}
 @media (max-width:1024px){
   .hero__in{grid-template-columns:1fr}
   .hero__fig{order:-1}
+  .hero__fig--portrait{justify-self:center;width:min(100%,320px)}
   .stats__grid{grid-template-columns:repeat(2,1fr)}
   .scales__in{grid-template-columns:1fr;gap:8px}
   .pbody__in,.cv__in{grid-template-columns:1fr}
