@@ -282,8 +282,8 @@ details[open] .pm::after{transform:rotate(0)}
 .planches__grid--steps .planche__art img{width:100%;height:100%;object-fit:contain}
 .planches__grid--steps figcaption .mono{color:var(--key)}
 @media (max-width:720px){.t-calque .planches__grid.planches__grid--steps{grid-template-columns:1fr}}
-.phero__art model-viewer.mv{display:block;width:100%;height:100%;min-height:360px;aspect-ratio:4/3;background:#FBFAF7;--poster-color:#FBFAF7;--progress-bar-color:#2F55D4}
-.mv__help{position:absolute;left:10px;bottom:10px;margin:0;padding:4px 8px;background:rgba(255,255,255,.9);color:var(--muted);font-size:12px;pointer-events:none}
+.phero__art model-viewer.mv{display:block;width:100%;height:100%;min-height:360px;aspect-ratio:4/3;background:#2A3B4F;--poster-color:#2A3B4F;--progress-bar-color:#2F55D4}
+.mv__help{position:absolute;left:10px;bottom:10px;margin:0;padding:4px 8px;background:rgba(15,24,35,.6);color:#E8ECF2;font-size:12px;pointer-events:none}
 .phero__art{position:relative}
 .lb__fig{position:relative;display:flex;justify-content:center}
 .lb__spin{position:absolute;top:50%;left:50%;width:44px;height:44px;margin:-22px 0 0 -22px;border-radius:50%;border:4px solid rgba(255,255,255,.6);border-top-color:#2F55D4;background:rgba(8,10,14,.55);box-shadow:0 0 0 6px rgba(8,10,14,.25);opacity:0;pointer-events:none;transition:opacity .2s}
