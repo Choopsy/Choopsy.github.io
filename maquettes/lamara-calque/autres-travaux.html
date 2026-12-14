@@ -77,7 +77,7 @@ document.querySelectorAll('.filters button').forEach(function(b){b.addEventListe
 })});
 (function(){var L=[].slice.call(document.querySelectorAll('.planche__art'));if(!L.length)return;
   var d=document.createElement('dialog');d.className='lb';d.innerHTML='<button type="button" class="lb__x" aria-label="Fermer">×</button><button type="button" class="lb__prev" aria-label="Image précédente">‹</button><button type="button" class="lb__next" aria-label="Image suivante">›</button><img alt=""><p></p>';document.body.appendChild(d);
-  var i=0,im=d.querySelector('img'),cp=d.querySelector('p');function show(n){i=(n+L.length)%L.length;im.src=L[i].href;im.alt=L[i].dataset.cap;cp.textContent=L[i].dataset.cap}
+  var i=0,im=d.querySelector('img'),cp=d.querySelector('p');function big(n){var a=L[(n+L.length)%L.length],x=new Image();x.src=a.href;return x}function show(n){i=(n+L.length)%L.length;var a=L[i],t=a.querySelector('img'),k=i;im.removeAttribute('src');if(t)im.src=t.currentSrc||t.src;im.alt=a.dataset.cap;cp.textContent=a.dataset.cap;var x=big(i);if(x.complete&&x.naturalWidth)im.src=a.href;else x.onload=function(){if(i===k)im.src=a.href};big(i+1);big(i-1)}
   L.forEach(function(a,n){a.addEventListener('click',function(e){e.preventDefault();show(n);d.showModal()})});
   d.querySelector('.lb__x').onclick=function(){d.close()};d.querySelector('.lb__prev').onclick=function(){show(i-1)};d.querySelector('.lb__next').onclick=function(){show(i+1)};
   d.addEventListener('click',function(e){if(e.target===d)d.close()});
