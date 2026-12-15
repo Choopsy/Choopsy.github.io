@@ -283,6 +283,7 @@ details[open] .pm::after{transform:rotate(0)}
 .planches__grid--steps figcaption .mono{color:var(--key)}
 @media (max-width:720px){.t-calque .planches__grid.planches__grid--steps{grid-template-columns:1fr}}
 .phero__art model-viewer.mv{display:block;width:100%;height:100%;min-height:360px;aspect-ratio:4/3;background:#2A3B4F;--poster-color:#2A3B4F;--progress-bar-color:#2F55D4}
+.mv3d{position:relative;margin-top:16px}.mv3d__go{position:absolute;inset:0;margin:auto;width:fit-content;height:fit-content;transform:none;transition:background .15s;z-index:2;padding:12px 20px;background:#2F55D4;color:#fff;border:0;font:inherit;font-weight:600;cursor:pointer;box-shadow:0 6px 20px rgba(0,0,0,.35)}.mv3d__go:hover{background:#2446B8}.mv3d model-viewer.mv{display:block;width:100%;height:auto;aspect-ratio:4/3;background:#2A3B4F;--poster-color:#2A3B4F;--progress-bar-color:#2F55D4}
 .mv__help{position:absolute;left:10px;bottom:10px;margin:0;padding:4px 8px;background:rgba(15,24,35,.6);color:#E8ECF2;font-size:12px;pointer-events:none}
 .phero__art{position:relative}
 .lb__fig{position:relative;display:flex;justify-content:center}
